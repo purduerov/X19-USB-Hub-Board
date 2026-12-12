@@ -4116,7 +4116,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 125.73) (xy 92.71 128.27)
+			(xy 92.71 125.73) (xy 92.71 133.35)
 		)
 		(stroke
 			(width 0)
@@ -4766,7 +4766,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 144.78) (xy 92.71 133.35)
+			(xy 92.71 144.78) (xy 92.71 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5732,7 +5732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f8af7fa-a1bf-487a-8cab-1d0a37366ab7")
-		(property "Reference" "D5"
+		(property "Reference" "D4"
 			(at 78.74 134.6199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5807,7 +5807,7 @@
 		(instances
 			(project "X19-USB-Hub-Board"
 				(path "/95e7ccb6-701a-4570-b93f-f5431fbf25de"
-					(reference "D5")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -6250,7 +6250,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CC0402KPX5R6BB33"
+		(property "Part Number" ""
 			(at 139.7 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7494,7 +7494,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78866302-0138-406b-b55a-2e3a57ba5cc4")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 139.7 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7554,7 +7554,7 @@
 		(instances
 			(project "X19-USB-Hub-Board"
 				(path "/95e7ccb6-701a-4570-b93f-f5431fbf25de"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -8873,7 +8873,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 92.71 130.81 0)
+		(at 92.71 135.89 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8884,7 +8884,7 @@
 		(dnp no)
 		(uuid "f6d1743f-e1c9-40b4-9b48-b17b909cf51c")
 		(property "Reference" "C1"
-			(at 93.472 128.778 0)
+			(at 93.472 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8895,7 +8895,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 93.726 133.096 0)
+			(at 93.726 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8906,7 +8906,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 92.71 130.81 0)
+			(at 92.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8917,7 +8917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 130.81 0)
+			(at 92.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8928,7 +8928,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 92.71 130.81 0)
+			(at 92.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,7 +8939,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 92.71 130.81 0)
+			(at 92.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8950,7 +8950,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 92.71 130.81 0)
+			(at 92.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8961,7 +8961,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 92.71 130.81 0)
+			(at 92.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
