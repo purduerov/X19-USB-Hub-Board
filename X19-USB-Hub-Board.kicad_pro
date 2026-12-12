@@ -867,7 +867,7 @@
         "uuid": "95e7ccb6-701a-4570-b93f-f5431fbf25de"
       }
     ],
-    "used_designators": "L1-2,Q1,FB1-9,U1-23,C1-83,Y1-6,D1-8,#PWR1-106,H1-4,R1-52,#FLG1-10,J1-13,NT1-5,TP1-10",
+    "used_designators": "L1-2,Q1,R1-70,H1-4,#FLG1-10,J1-18,NT1-5,D1-8,RN1-4,Y1-8,#PWR1-125,FB1-10,C1-141,U1-23,TP1-10",
     "variants": [
       {
         "name": "pcie_switch"
