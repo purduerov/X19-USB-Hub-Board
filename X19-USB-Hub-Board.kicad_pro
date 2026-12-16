@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 2.7,
+          "height": 5.4,
+          "width": 5.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 3,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -81,7 +81,20 @@
           "width": 0.19
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|55049200|69599200|c73c2640-125e-4144-b670-3efba1ea3852|0b866225-0439-48fc-8827-25f6ee9f3f92",
+          ""
+        ],
+        [
+          "silk_edge_clearance|55049200|69599200|c73c2640-125e-4144-b670-3efba1ea3852|3d0f7629-f7d0-4e19-b9b8-5bd499169a45",
+          ""
+        ],
+        [
+          "silk_edge_clearance|55049200|83099200|c73c2640-125e-4144-b670-3efba1ea3852|3e40fe90-4e3d-4247-a763-0590f5b74e53",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
